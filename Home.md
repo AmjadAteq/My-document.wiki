@@ -13,4 +13,7 @@ _italic_ or __bold__
 * 4
 > abc
 >
-> def## 
+> def##   
+
+*[click here](https://youtu.be/ZrUYRGvKT2w?si=nLERU78fJtHPbIB- "قران كريم هزاع البلوشي")* to listen to quraan
+[![UQU](https://upload.wikimedia.org/wikipedia/ar/c/c3/Umm_Al-Qura_University_logo.png)](https://uqu.edu.sa/)
